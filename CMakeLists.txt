@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.24)
 
-project(hello_world)
+project(string_calc)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -15,7 +15,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(hello_test tests/hello_test.cpp src/hello.cpp)
-add_executable(main main.cpp src/hello.cpp)
+add_executable(string_calc_test tests/string_calc_test.cpp src/string_calc.cpp)
+add_executable(main main.cpp src/string_calc.cpp)
 
-target_link_libraries(hello_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(string_calc_test PRIVATE Catch2::Catch2WithMain)
